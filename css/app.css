@@ -35,6 +35,7 @@ body {
 }
 
 /* Allow anchor targets to clear the sticky header */
+/* TODO: Check if this is necessary */
 #about,
 #projects,
 #skills,
@@ -378,17 +379,50 @@ main {
 }
 
 .language {
-  padding: 8px 18px;
+  display: inline-block;
+  padding: 10px 22px;
+  border: 1px solid var(--color-border);
   border-radius: 999px;
-  background: color-mix(
-    in srgb,
-    var(--color-border) 35%,
-    var(--color-surface) 65%
-  );
-  color: var(--color-navy);
+
+  color: #fff;
   font-size: 0.9rem;
-  font-weight: 500;
+  font-weight: 700;
   line-height: 1.4;
+  text-shadow:
+    0 1px 4px #000,
+    0 0 3px #000;
+}
+
+/* Spain: simplified red / yellow / red bands */
+.language-spanish {
+  background: linear-gradient(
+    to bottom,
+    #aa151b 0% 25%,
+    #f1bf00 25% 75%,
+    #aa151b 75% 100%
+  );
+}
+
+/* England: red cross on white */
+.language-english {
+  background:
+    linear-gradient(
+      to bottom,
+      transparent 38%,
+      #ce1124 38% 62%,
+      transparent 62%
+    ),
+    linear-gradient(to right, #fff 42%, #ce1124 42% 58%, #fff 58%);
+}
+
+/* France: blue / white / red bands */
+.language-french {
+  background: linear-gradient(
+    to right,
+    #002395 0% 33.333%,
+    #fff 33.333% 66.667%,
+    #ed2939 66.667% 100%
+  );
 }
 
 /* ==============================
@@ -676,10 +710,25 @@ main {
   outline-offset: 2px;
 }
 
+.contact-form > h3 {
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-navy);
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.contact-disclosure {
+  display: grid;
+  gap: 8px;
+}
+
 .contact-note {
   color: var(--color-muted);
   font-size: 0.85rem;
   line-height: 1.6;
+  padding-bottom: 0;
 }
 
 /* Submit button */

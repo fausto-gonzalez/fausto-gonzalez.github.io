@@ -5,6 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <script
+      src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+      async
+      defer
+    ></script>
+    <script
       src="https://code.jquery.com/jquery-4.0.0.js"
       integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U="
       crossorigin="anonymous"
@@ -90,7 +95,9 @@
             <p class="code-badge">Engineering meets software.</p>
           </div>
 
-          <p class="hero-location">📍 Brampton, Ontario, Canada</p>
+          <p class="hero-location">
+            📍 Brampton, Ontario, Canada &#127464;&#127462;
+          </p>
         </div>
 
         <div id="about">
@@ -115,9 +122,9 @@
               expanding my front-end and UX design skills.
             </p>
             <div class="about-languages">
-              <span class="language">Spanish</span>
-              <span class="language">English</span>
-              <span class="language">French</span>
+              <span class="language language-spanish">Spanish</span>
+              <span class="language language-english">English</span>
+              <span class="language language-french">French</span>
             </div>
           </div>
         </div>
@@ -224,10 +231,11 @@
 
           <form
             class="contact-form"
-            action="mailto:fausto.gonzalezescobar@triosstudent.com"
+            action="https://formspree.io/f/xnpvaeed"
             method="post"
-            enctype="text/plain"
           >
+            <input type="hidden" name="_language" value="en" />
+
             <div class="contact-field">
               <label for="contact-name">Name</label>
               <input
@@ -263,11 +271,31 @@
               ></textarea>
             </div>
 
-            <p class="contact-note">
-              Submitting opens your email app. Send the email there to deliver
-              your message.
-            </p>
+            <h3>Privacy disclosure</h3>
+            <div class="contact-disclosure">
+              <p class="contact-note">
+                When you send me a message through this website, Formspree
+                processes the name, email address, and comment you submit so I
+                can receive your message and reply.
+              </p>
+              <p class="contact-note">
+                I use Cloudflare Turnstile to protect this form from automated
+                spam. It runs in the background and processes technical
+                information, including your IP address and information about
+                your browser, to help detect bots. For details, see
+                <a
+                  href="https://www.cloudflare.com/en-gb/turnstile-privacy-policy/"
+                >
+                  Cloudflare’s Turnstile Privacy Addendum</a
+                >.
+              </p>
+            </div>
 
+            <div
+              class="cf-turnstile"
+              data-sitekey="0x4AAAAAAGg5Nmlh0qQCreX_"
+              data-language="en"
+            ></div>
             <button type="submit">Send message</button>
           </form>
         </div>
